@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 26 Dec 2026 10:46:00 +0000
+Description: admin-assist agent
+Label: aa-agent
+Origin: admin-assist
+Suite: stable
+MD5Sum:
+ be251b6d7e6c747cb7e622b6c9a0979d             8950 main/binary-amd64/Packages
+ a0327f97696f629d9c0d93ce1de5ac23             2460 main/binary-amd64/Packages.gz
+ 6f649a331f2670ac82207e3631c096d1             8950 main/binary-arm64/Packages
+ be1199a45d37acddb6ab2bc34837a01d             2462 main/binary-arm64/Packages.gz
+SHA1:
+ 529d374f7c4e202e950826ddc600acd4aae02056             8950 main/binary-amd64/Packages
+ 621db6832faad93cdc0cc1feab6d6cb3ef4f8002             2460 main/binary-amd64/Packages.gz
+ f40ccdcaeeeb5ab486562abff3359ac59fe6d80c             8950 main/binary-arm64/Packages
+ 5a3819c5c838d3202d522489f54c4894fa912894             2462 main/binary-arm64/Packages.gz
+SHA256:
+ 040a671f316a6b523faf15d33cc75597be11210e3fd2c7e831027af37955647b             8950 main/binary-amd64/Packages
+ 401c29f7509f7520555aecde6c338c818a830bb3ee8e72cf072aaf49499daf10             2460 main/binary-amd64/Packages.gz
+ de03c0a177aa800939ad94e9cd6a9f9c32d99053eba484ccba219800a0441079             8950 main/binary-arm64/Packages
+ d2058ab1ac0d807c788b282c8cd1a3c3d1b3c54cb104751a4ced9c6c89059634             2462 main/binary-arm64/Packages.gz
+SHA512:
+ ce296752df9e0e8492f277ba2aec5e8075ce5254b40d4df02e14625a0a04ccd0d76bc05c59b0008d419481376f8493bdb80f464ece13877ad2afe5fd1e2b6c7a             8950 main/binary-amd64/Packages
+ 930c56f8d2cd64ae3aef6983aa41a184debd8b006295a9203b499b00c53d9f868e9aab8d172c07614550727f4180f582e76b10f2061949dc00afa9aac5008e2e             2460 main/binary-amd64/Packages.gz
+ 3256aa41c327178475e3c6183e70b8bc89061e609ab7d468376e6cb553222e5f1b8c7c7a7417d6adb450149ea213c674a4ab3c3a47e7f0bfee7ca14f643e3798             8950 main/binary-arm64/Packages
+ 80f183618fcbf3ee03d5c5a0f951afb0cbfef7f933ea146953b942dd30af0119a10c6d01e79c2773d90f711166baf39aa41cf38e58805426f851971868f0af1c             2462 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE2CiCHdH+8dhWJTIz60ry22VVubgFAmsvmugACgkQ60ry22VV
+ubg8Vg//Sea0jTPgjcutaJZr3z+cPJZ5DTotNSUcfEPkpZ99jRbZyHYWurCJtVeV
+zb9julkgSltik4YT6AbyNk0SK/PSzaUq89FxGv4kpRFEj6KGcjyGLm5h9Z5QzN+8
+lSsLS05HmweINxmiEUsrB9FHfS+j1I7MOvRl+GiFiVz7GjQmb6+0hA/+eo4NupaJ
+N41y12Cy327gR5UypGfzzt/Z+WEv50gTnXekP4s1mlNL805X0F7Ua9ghPxN3VGhf
+W/SZz1uSXSSq/s2fHKI8nlvjVcMeAg28k2aXK2nCTUQvRt230lWXJS2gerc84nuh
+X2oOnyblcx6ocnXLOZE2LgUOnbHme4ZE1xmnwm64qTsoevAFwhIW8Jdhsx/dzqa6
+mavskL7Sw0nZi/fj8tjE51rnWgSetatw8/otBtHwudFHKDrmcOdPMgRa3KCXpXfL
+Inf8DnFdXjXIwcWU3jTcZO22MZ3eXIP3Lk+2Tos1MeQplxaSqL2YTtMwZ6JaTH/S
+5IEziWy9bB+J/28NR/oPbalI8Vz9q9qwUp966zHTpRWHbn3vwXgl/XSy47SzmLjB
+KjQlK8KUr6+VbTtFebawD+mdkq4oIaJh1VSKEqbeCtU5e/R9td7CGxbZ7ZZG38Z9
+ntZr2j6zjPztm9HD1cZmWOv1N9wlP2o+Jd/uy+jwGUKRCGgI4jE=
+=QRYl
+-----END PGP SIGNATURE-----

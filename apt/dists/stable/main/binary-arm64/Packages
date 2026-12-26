@@ -1,0 +1,210 @@
+Package: aa-agent-sbom
+Architecture: arm64
+Version: 1.1.1-1
+Priority: optional
+Section: admin
+Maintainer: Megainformatyk <admin@megainformatyk.pl>
+Installed-Size: 72833
+Depends: aa-agent (= 1.1.1-1)
+Filename: pool/main/aa-agent-sbom_1.1.1-1_arm64.deb
+Size: 20606334
+MD5sum: 45f65c298990f13280a86cfb5e7d9ac2
+SHA1: ed39dba499ce9b335f534dd7851ae8d7ab18bc83
+SHA256: 4d51730a9ff914f6a1c0f5235af082eb058ea18125b89a7c7999882280e94f40
+SHA512: 4d4f134b170ef2c73895c9ff3f4f0028a683caad068d0e3ee4640a0b3e7742184ebde4d93474d6afc82431c0dbf1b74d0fbe70c0215bc07dd5eeb2add904ce55
+Homepage: https://panel.megainfra.pl
+Description: admin-assist container image scanner
+ aa-agent-sbom builds SBOMs of the host's container images (syft) for
+ aa-agent, which runs it only when its signed manifest names the
+ running release.
+
+Package: aa-agent-sbom
+Architecture: arm64
+Version: 1.1.2-1
+Priority: optional
+Section: admin
+Maintainer: Megainformatyk <admin@megainformatyk.pl>
+Installed-Size: 72833
+Depends: aa-agent (= 1.1.2-1)
+Filename: pool/main/aa-agent-sbom_1.1.2-1_arm64.deb
+Size: 20606332
+MD5sum: 55ef225a194ddcdac4f5ba68c70d8241
+SHA1: 60f62a044eacbca1de4056570bcf4cf38c612f78
+SHA256: 12568656dde473de968947bf37c51e2c41d752a9bb4524ca0db08b3183d076ef
+SHA512: b4241bc65d1e26d5978f08b2476c73b5e4fd42d6a31cca64d0922bb19c570cc7015efb3099f51a529161ee6f6246ffbfff587a3d0867c9ec037f4ef70b5a1c7d
+Homepage: https://panel.megainfra.pl
+Description: admin-assist container image scanner
+ aa-agent-sbom builds SBOMs of the host's container images (syft) for
+ aa-agent, which runs it only when its signed manifest names the
+ running release.
+
+Package: aa-agent-sbom
+Architecture: arm64
+Version: 1.2.0-1
+Priority: optional
+Section: admin
+Maintainer: Megainformatyk <admin@megainformatyk.pl>
+Installed-Size: 72833
+Depends: aa-agent (= 1.2.0-1)
+Filename: pool/main/aa-agent-sbom_1.2.0-1_arm64.deb
+Size: 20606338
+MD5sum: b7feed685a99a52d1266ad1458a356dd
+SHA1: 1c0b80b08542d819d94262564cbcc7d9098da90e
+SHA256: 53eeb8deb5c59d401a5bfa98c7606f394c534ace7be771e0e8c0ff1ec9f2b50f
+SHA512: 72264cdebe21aeb2dcad313603ef121ff9a53544575cf456da7b3314a451b5a5becb8214e249aed4fafcf578bdb5a6c78ed0e1b496f973d722537a8f42714cd1
+Homepage: https://panel.megainfra.pl
+Description: admin-assist container image scanner
+ aa-agent-sbom builds SBOMs of the host's container images (syft) for
+ aa-agent, which runs it only when its signed manifest names the
+ running release.
+
+Package: aa-agent-sbom
+Architecture: arm64
+Version: 1.2.1-1
+Priority: optional
+Section: admin
+Maintainer: Megainformatyk <admin@megainformatyk.pl>
+Installed-Size: 72833
+Depends: aa-agent (= 1.2.1-1)
+Filename: pool/main/aa-agent-sbom_1.2.1-1_arm64.deb
+Size: 20606326
+MD5sum: e946e13c163709c9b52b7a517252ce75
+SHA1: e7f5169357db62909d76e1884eb45112a5f56b37
+SHA256: f555547754f2467a1666b802f5d092e0e051b064ebda70367ba6bc93a32600bf
+SHA512: 9de80a121dc5ab965d1aedf8ab3f3d55867da2f9318a355fdc7083366369a8e96ef9c913b1e8687540d17fd40c81c77da4cef90f91bcd68bcea745f3c45c3251
+Homepage: https://panel.megainfra.pl
+Description: admin-assist container image scanner
+ aa-agent-sbom builds SBOMs of the host's container images (syft) for
+ aa-agent, which runs it only when its signed manifest names the
+ running release.
+
+Package: aa-agent-sbom
+Architecture: arm64
+Version: 1.3.0-1
+Priority: optional
+Section: admin
+Maintainer: Megainformatyk <admin@megainformatyk.pl>
+Installed-Size: 72833
+Depends: aa-agent (= 1.3.0-1)
+Filename: pool/main/aa-agent-sbom_1.3.0-1_arm64.deb
+Size: 20606328
+MD5sum: e557c112a92c5c28eaec7682b9dd6215
+SHA1: ffd7cee3f88ebe2318a956a54a221109d6559847
+SHA256: a59952e8ade8a27b540f3187858f53f45f843b360fe7add385c1df43747275cb
+SHA512: d2234d9da4611523f7421f403676bb65fcf25cf53eb8a7ad5bd851c6327b6e97aec35e309f575d4cff16637e3af15b87d74bf4596522effa759361131f6498b4
+Homepage: https://panel.megainfra.pl
+Description: admin-assist container image scanner
+ aa-agent-sbom builds SBOMs of the host's container images (syft) for
+ aa-agent, which runs it only when its signed manifest names the
+ running release.
+
+Package: aa-agent
+Architecture: arm64
+Version: 1.1.1-1
+Priority: optional
+Section: admin
+Maintainer: Megainformatyk <admin@megainformatyk.pl>
+Installed-Size: 10188
+Recommends: ca-certificates
+Filename: pool/main/aa-agent_1.1.1-1_arm64.deb
+Size: 3636818
+MD5sum: d8301679e611b012f8ecc8b2c4e0dda7
+SHA1: 64c458f442296fbfccd9883a727a1576276623c9
+SHA256: 2920123bb883afd8e739e766af09c2eb563f2434edf3006cc5dca18f4e4c7607
+SHA512: acb29e984cfcf64761f8e2a3e0cef8811dfe5b7d3ae0a34e9eb74ee6bcc14c97be5dfcb84187708c2db3778bdc290a6771e93b4c4a49775e1707ed5946f8854a
+Homepage: https://panel.megainfra.pl
+Description: admin-assist fleet security agent
+ aa-agent reports the host's packages, vulnerabilities, containers and
+ posture to the admin-assist panel. It only calls home over HTTPS, never
+ listens on a port and never changes the host. The package ships the
+ agent, its hardened systemd units, the aa-agent system user and its
+ directories; the aa_agent Ansible role configures and enrolls it.
+
+Package: aa-agent
+Architecture: arm64
+Version: 1.1.2-1
+Priority: optional
+Section: admin
+Maintainer: Megainformatyk <admin@megainformatyk.pl>
+Installed-Size: 10188
+Recommends: ca-certificates
+Filename: pool/main/aa-agent_1.1.2-1_arm64.deb
+Size: 3636814
+MD5sum: 0d2fd8847c0d620e2bae01bb157df9b9
+SHA1: 06931d0a9ae62b3068b61c2fd68f85b0b17a5423
+SHA256: eaafce8f93835c6b444c449bb4b2ab7cfff299c455667a30f0bcd9b5b1d3ba8f
+SHA512: fb9cb531a318ede0d0b49db3aff4137b6f29b5132efd34d18b7b9d564b47c172a0da7f926e21961aeb48b04ae77e3bec972118f58e5f2ad4cf458c6c4177a49a
+Homepage: https://panel.megainfra.pl
+Description: admin-assist fleet security agent
+ aa-agent reports the host's packages, vulnerabilities, containers and
+ posture to the admin-assist panel. It only calls home over HTTPS, never
+ listens on a port and never changes the host. The package ships the
+ agent, its hardened systemd units, the aa-agent system user and its
+ directories; the aa_agent Ansible role configures and enrolls it.
+
+Package: aa-agent
+Architecture: arm64
+Version: 1.2.0-1
+Priority: optional
+Section: admin
+Maintainer: Megainformatyk <admin@megainformatyk.pl>
+Installed-Size: 10188
+Recommends: ca-certificates
+Filename: pool/main/aa-agent_1.2.0-1_arm64.deb
+Size: 3636834
+MD5sum: 56e46218b483d16e60fc0dc96dbdef38
+SHA1: 4116c2d7cfdf7552d91ed022e0f0aef2733ddd25
+SHA256: 361a69c1c7744280b1c7c06d9b03b8932a23313cd23105e733db8b6a0b86e07e
+SHA512: 0c240889e26aeb1b2e8a77f1e757764f03b37aebed6c9ce3197aa6dae1792550ffbafec9f2450cc6ad9a79724d98ab5510369b920457e3f8aa05aeb4b2722bb4
+Homepage: https://panel.megainfra.pl
+Description: admin-assist fleet security agent
+ aa-agent reports the host's packages, vulnerabilities, containers and
+ posture to the admin-assist panel. It only calls home over HTTPS, never
+ listens on a port and never changes the host. The package ships the
+ agent, its hardened systemd units, the aa-agent system user and its
+ directories; the aa_agent Ansible role configures and enrolls it.
+
+Package: aa-agent
+Architecture: arm64
+Version: 1.2.1-1
+Priority: optional
+Section: admin
+Maintainer: Megainformatyk <admin@megainformatyk.pl>
+Installed-Size: 10188
+Recommends: ca-certificates
+Filename: pool/main/aa-agent_1.2.1-1_arm64.deb
+Size: 3636824
+MD5sum: f92f83e66d999b25eed2d5519cd6cd80
+SHA1: 36dd557d330d4e1cf416882a86f923cddb2bd954
+SHA256: b16b5eaef537578265b055f7666128c79affdc4cd13ad46e893eefdf53c87edb
+SHA512: 9929f1ada155a461ec654c1529a8e05a705bf95571b70e24ad1d4f7af001cbb7e432cdbbdf92212f6320e79b5def0b495357b0700f809c2b49e173c9d540eff3
+Homepage: https://panel.megainfra.pl
+Description: admin-assist fleet security agent
+ aa-agent reports the host's packages, vulnerabilities, containers and
+ posture to the admin-assist panel. It only calls home over HTTPS, never
+ listens on a port and never changes the host. The package ships the
+ agent, its hardened systemd units, the aa-agent system user and its
+ directories; the aa_agent Ansible role configures and enrolls it.
+
+Package: aa-agent
+Architecture: arm64
+Version: 1.3.0-1
+Priority: optional
+Section: admin
+Maintainer: Megainformatyk <admin@megainformatyk.pl>
+Installed-Size: 10188
+Recommends: ca-certificates
+Filename: pool/main/aa-agent_1.3.0-1_arm64.deb
+Size: 3636832
+MD5sum: bcaa9362c221d4fe4e5e6ccbdc49465a
+SHA1: 6eaff22e4036a9976583f64733bbaeaff0ebc048
+SHA256: f8cb278aa93272e7fc2ce95434679074e6e826156a803aa9e4ef501644b87c47
+SHA512: 4d03b98b4f23d547555fb11841b1d2372c1f655d5f8a3c811913bdaf946b6c34153ea96e6d7b09b78a73503189c30752b83c8483aedc15795193f752f6df58bf
+Homepage: https://panel.megainfra.pl
+Description: admin-assist fleet security agent
+ aa-agent reports the host's packages, vulnerabilities, containers and
+ posture to the admin-assist panel. It only calls home over HTTPS, never
+ listens on a port and never changes the host. The package ships the
+ agent, its hardened systemd units, the aa-agent system user and its
+ directories; the aa_agent Ansible role configures and enrolls it.
+
